@@ -339,7 +339,9 @@ tools/AgentTool/
 
 ---
 
-## 7. Design Patterns Worth Stealing
+## Transferable Design Patterns
+
+> The following patterns from the Tool System can be directly applied to any plugin or extension architecture.
 
 ### Pattern 1: Behavioral Flags Over Capability Classes
 

@@ -346,7 +346,9 @@ If prompt-too-long errors occur, reactive compaction can compress the conversati
 
 ---
 
-## 7. Design Patterns Worth Stealing
+## Transferable Design Patterns
+
+> The following patterns from QueryEngine can be directly applied to any system that orchestrates LLM interactions.
 
 ### Pattern 1: AsyncGenerator as Communication Protocol
 

@@ -511,7 +511,9 @@ Key design:
 
 ---
 
-## 12. Design Patterns Worth Stealing
+## Transferable Design Patterns
+
+> The following patterns from the Plugin System can be directly applied to any extensible application architecture.
 
 ### Pattern 1: Isolation by Default
 

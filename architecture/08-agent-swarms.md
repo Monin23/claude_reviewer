@@ -262,7 +262,9 @@ When spawning teammates, the leader propagates:
 
 ---
 
-## 7. Design Insights
+## Transferable Design Patterns
+
+> The following patterns from the Swarm system can be directly applied to any multi-agent or distributed coordination architecture.
 
 ### Why File-Based Mailboxes?
 

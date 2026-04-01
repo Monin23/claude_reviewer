@@ -316,7 +316,9 @@ The total is compared against `getEffectiveContextWindowSize()` to show percenta
 
 ---
 
-## Design Insights
+## Transferable Design Patterns
+
+> The following patterns from the Context Assembly system can be directly applied to any LLM prompt engineering architecture.
 
 ### Why Memoize, Not Cache?
 
