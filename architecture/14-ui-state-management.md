@@ -909,7 +909,7 @@ This state is **session-scoped** (not persisted across resume) and tracks the ap
 
 ---
 
-## 11. Transferable Design Patterns
+## Transferable Design Patterns
 
 > The following patterns can be directly applied to other agentic systems or CLI tools.
 

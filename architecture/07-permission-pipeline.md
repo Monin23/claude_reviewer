@@ -429,7 +429,7 @@ flowchart TD
 
 ---
 
-## 9. Transferable Design Patterns
+## Transferable Design Patterns
 
 > The following patterns can be directly applied to other AI agent permission systems or security pipelines.
 

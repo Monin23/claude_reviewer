@@ -281,7 +281,7 @@ Key rule from the prompt engineering:
 
 ---
 
-## 7. Transferable Design Patterns
+## Transferable Design Patterns
 
 > The following patterns can be directly applied to other agentic systems or multi-agent orchestrators.
 

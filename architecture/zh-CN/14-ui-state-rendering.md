@@ -191,7 +191,7 @@ export type VimMode = 'INSERT' | 'NORMAL'
 
 ---
 
-## 11. 可迁移设计模式
+## 可迁移设计模式
 
 ### 模式 1："35 行替代一个库"
 

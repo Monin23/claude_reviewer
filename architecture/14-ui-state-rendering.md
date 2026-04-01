@@ -300,7 +300,9 @@ Keybindings operate in layered contexts with different active bindings:
 
 ---
 
-## 11. Design Patterns Worth Stealing
+## Transferable Design Patterns
+
+> The following patterns from the UI rendering system can be directly applied to any high-performance terminal or embedded UI framework.
 
 ### Pattern 1: "35 Lines Replace a Library"
 

@@ -794,7 +794,7 @@ The `feature()` call is resolved at build time by `bun:bundle`. In external buil
 
 ---
 
-## 11. Transferable Design Patterns
+## Transferable Design Patterns
 
 > The following patterns, distilled from Claude Code's infrastructure layer, are directly applicable to any complex CLI tool or agentic system.
 

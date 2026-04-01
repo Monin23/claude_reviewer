@@ -415,7 +415,7 @@ sequenceDiagram
 
 ---
 
-## 8. Transferable Design Patterns
+## Transferable Design Patterns
 
 > The following patterns can be directly applied to other CLI tools or process orchestration systems.
 

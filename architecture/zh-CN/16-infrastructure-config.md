@@ -446,7 +446,7 @@ export async function resolveGitDir(startPath?: string): Promise<string | null> 
 
 ---
 
-## 11. 可迁移的设计模式
+## 可迁移设计模式
 
 > 以下模式从 Claude Code 基础设施层提炼而来，可直接应用于任何复杂 CLI 工具或 Agentic 系统。
 

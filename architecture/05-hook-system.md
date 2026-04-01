@@ -274,7 +274,7 @@ This means a plugin's security hook can block an operation even if another plugi
 
 ---
 
-## 8. Transferable Design Patterns
+## Transferable Design Patterns
 
 > The following patterns can be directly applied to other agentic systems or CLI tools.
 
